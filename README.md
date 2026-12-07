@@ -20,7 +20,7 @@ I design and ship focused **learning prototypes** to demonstrate skills — not 
 
 ## Stack
 
-Next.js · Vite · React · Vercel · Neon (PostgreSQL) · Resend · Mistral · TypeScript
+Next.js · Vite · React · Vercel · Neon (PostgreSQL) · Resend · GroqCloud · TypeScript
 
 ## Contact
 

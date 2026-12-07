@@ -13,7 +13,7 @@ I built a live research prototype that takes a Nordic / Arctic site profile and 
 3. Read score + grade + risks + ranked backups; optional AI prose never changes the score.
 4. Methodology, assumptions, and limitations are documented on the project site.
 
-**What it proves:** end-to-end ship of a domain scoring engine (Next.js, Neon, MapLibre, optional Mistral) for OT / satellite connectivity literacy.
+**What it proves:** end-to-end ship of a domain scoring engine (Next.js, Neon, MapLibre, optional GroqCloud) for OT / satellite connectivity literacy.
 
 **What it is not:** customer deployments, SLAs, live RF monitoring, procurement advice, or a SaaS.
 
