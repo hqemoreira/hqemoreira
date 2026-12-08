@@ -15,7 +15,7 @@ Order matches the portfolio Work section — **GRYPS leads; Triangora and Morea 
 ### Build depth order
 
 1. **GRYPS hygiene** — 60s walkthrough must work (same inputs → same score; non-commercial copy).
-2. **Triangora deepen** — primary job: paste/upload intel → extract atomic claims with traceability → then evidence / adversarial layers.
+2. **Triangora deepen** — primary job through provisional triangulation report; next layers: adversarial review / adjudication.
 3. **Morea maintain** — inventory → pack trail unbroken; no expansion races.
 
 Portfolio / hqemoreira: keep narrative accurate and point evaluators at GRYPS first.
