@@ -2,6 +2,8 @@
 
 **Posture:** Personal reskilling · hiring conversations only · non-commercial · not a product for sale.
 
+**Focus lock:** Portfolio showcase = GRYPS → Triangora → Morea. **Build order** = GRYPS hygiene → Triangora deep-build → Morea maintain. Shelved = Velu, Grantemia, Lycaon, Iraun (+ DisclAI). No new products (including Oso). See [FOCUS.md](./FOCUS.md).
+
 ## Lead with GRYPS
 
 I built a live research prototype that takes a Nordic / Arctic site profile and returns a **Resilience Signature** — score, grade, top risk, and ranked connectivity options — from a deterministic Model v0.4 engine.
@@ -24,12 +26,16 @@ I built a live research prototype that takes a Nordic / Arctic site profile and 
 - **Never lead with:** model logos, “I use Cursor/Claude,” or a tool wall without the closed loop.
 - **Walkthrough:** https://gryps.vercel.app/#advisor — no account / no email for the initial Signature.
 
-## Secondary (only after GRYPS)
+## Showcase after GRYPS (portfolio Work tabs)
 
 - **Triangora** ([triangora.vercel.app](https://triangora.vercel.app)) — multi-agent fact-verification research prototype (verifies existing claims; never generates intelligence). Non-commercial skill demo; GitHub private while under development. Not a verification SaaS.
 - **Morea** ([morea-pack.vercel.app](https://morea-pack.vercel.app)) — educational EU AI Act Article 4 Evidence Pack walkthrough. Not a compliance service.
+
+## Not hiring leads
+
 - **Monopati** — personal study roadmap tracker. Direction, not build proof.
-- **Archives** (Grantemia, Lycaon, DisclAI, Velu, Iraun) — frozen learning context if asked.
+- **Shelved** (Grantemia, Iraun, Lycaon, Velu, DisclAI) — frozen; Velu: no rename, no CRM+ reposition.
+- **Oso** — parked private idea only ([ideas/OSO.md](./ideas/OSO.md)); not a hiring lead and not an active build.
 
 ## One-liner for LinkedIn / intro
 

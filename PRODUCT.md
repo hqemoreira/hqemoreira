@@ -14,7 +14,7 @@ Owner + agents drafting public copy.
 
 ## Job to be done
 
-Keep HIRING_PROOF.md and NONCOMMERCIAL_COMPLIANCE.md accurate; point evaluators to GRYPS.
+Keep HIRING_PROOF.md, FOCUS.md, and NONCOMMERCIAL_COMPLIANCE.md accurate; point evaluators to GRYPS. Showcase order GRYPS → Triangora → Morea; shelved Velu/Grantemia/Iraun/Lycaon; Oso parked in `ideas/OSO.md`.
 
 ## Surface types
 
