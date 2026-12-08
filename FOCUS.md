@@ -2,6 +2,8 @@
 
 **Rule:** Stop spawning public products. Deepen what already ships. No new names this quarter.
 
+**Locked showcase:** GRYPS → Triangora → Morea. Shelved: Velu, Grantemia, Iraun, Lycaon, DisclAI. Oso: [ideas/OSO.md](./ideas/OSO.md) only.
+
 ## Portfolio showcase (open Work tabs)
 
 Order matches the portfolio Work section — **GRYPS leads; Triangora and Morea follow.**

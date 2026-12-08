@@ -2,7 +2,7 @@
 
 **Posture:** Personal reskilling · hiring conversations only · non-commercial · not a product for sale.
 
-**Focus lock:** Portfolio showcase = GRYPS → Triangora → Morea. **Build order** = GRYPS hygiene → Triangora deep-build → Morea maintain. Shelved = Velu, Grantemia, Lycaon, Iraun (+ DisclAI). No new products (including Oso). See [FOCUS.md](./FOCUS.md).
+**Focus lock:** Portfolio showcase = GRYPS → Triangora → Morea. **Build order** = GRYPS hygiene → Triangora deep-build → Morea maintain. Shelved = Velu, Grantemia, Iraun, Lycaon, DisclAI. No new products. Oso stays parked in [ideas/OSO.md](./ideas/OSO.md) only. See [FOCUS.md](./FOCUS.md).
 
 ## Lead with GRYPS
 
